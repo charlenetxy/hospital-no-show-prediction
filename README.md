@@ -24,10 +24,10 @@ Tools: R (data.table, rpart, rpart.plot, caTools, glm2, pROC, ggplot2).
 * Examined no-show trends across booking lead-time bands, patient age groups, and SMS reminder status.
 
 ![No-show rate by booking lead time](images/No_Show_by_Lead_Band.png)
-*No-show rate by booking lead time. [No-show rate rises steadily with booking lead time, from 4.7% for same-day appointments to about 33% for bookings made 30 or more days ahead.]*
+*[No-show rate rises steadily with booking lead time, from 4.7% for same-day appointments to about 33% for bookings made 30 or more days ahead.]*
 
 ![No-show rate by age group](images/No_Show_by_Age_Group.png)
-*No-show rate by age group. [Younger patients (under 40) miss appointments most often, at about 32-34%, while patients aged 60 and over miss the fewest, at about 20-22%.]*
+*[Younger patients (under 40) miss appointments most often, at about 32-34%, while patients aged 60 and over miss the fewest, at about 20-22%.]*
 
 ### 3. Modelling & Evaluation
 * Built a logistic regression model and a CART (decision tree) model.
